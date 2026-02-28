@@ -23,11 +23,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="ja">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <div className="flex justify-center w-full min-h-screen bg-gray-50">
+          <div className="flex flex-col justify-between w-full max-w-3xl min-h-screen bg-white shadow-lg">
+            {children}
+          </div>
+        </div>
       </body>
     </html>
   );
